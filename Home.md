@@ -8,7 +8,7 @@ Welcome to the wiki of the [**Node**](https://nodejs.org/en/) and [**Express**](
 
 This [**tutorial**](https://github.com/votungphan/nodejs-express-blog-tutorial/wiki) aims at the zero-to-hero completion for the development of a Blog Website with following features:
 
-- Node.js, Express with Redis, MongoDB, Eta template and Common middlewares stack.
+- Node.js, Express with Redis, MongoDB, Bootstrap Eta template and Middlewares stack.
 - Bootstrap v5.0 responsive theme with the offline mode support.
 - MVC-based architecture pattern (Models, Views, Controllers).
 - Lightweight responsive HTML5 editor integration for posts and comments.
