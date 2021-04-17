@@ -1,4 +1,4 @@
-Welcome to the wiki of the [**Node**](https://nodejs.org/en/) and [**Express**](https://expressjs.com/) tutorial to develop a responsive **Blog Website** with [**Bootstrap**](https://getbootstrap.com/docs/5.0/getting-started/introduction/) theme. Also, the tutorial is constructed in a way for being getting familiar with 15 steps of the 5 essential stages in the web application development process. 
+Welcome to the wiki of the [**Node**](https://nodejs.org/en/) and [**Express**](https://expressjs.com/) tutorial to develop a responsive **Blog Website** with [**Bootstrap**](https://getbootstrap.com/docs/5.0/getting-started/introduction/) theme. Also, the tutorial is constructed in a way for being getting familiar with **15 steps of the 5 essential stages in the generic Web Application Development process**. 
 
 ## Architecture at a Glance
 
