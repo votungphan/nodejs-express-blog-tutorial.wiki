@@ -45,17 +45,17 @@ Following is a summary of basic concepts and knowledges recommended to be taken 
 > 1. Market research
 > 1. Define functionality
 2. Design stage
-> 1. Sketch your application
-> 1. Plan your workflow
-> 1. Wireframe the UI
-> 1. Seek early validation
+> 4. Sketch your application
+> 4. Plan your workflow
+> 4. Wireframe the UI
+> 4. Seek early validation
 3. Development stage
-> 1. Architect the database
-> 1. Develop the frontend
-> 1. Build the backend
+> 8. Architect the database
+> 8. Develop the frontend
+> 8. Build the backend
 4. Launch stage
-> 1. Host the application
-> 1. Deploy the application
+> 11. Host the application
+> 12. Deploy the application
 
 ## License and Copyright
 
