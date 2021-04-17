@@ -1,4 +1,4 @@
-Welcome to the wiki of the [**Node**](https://nodejs.org/en/) and [**Express**](https://expressjs.com/) tutorial to develop a responsive **Blog Website** with [**Bootstrap**](https://getbootstrap.com/docs/5.0/getting-started/introduction/) theme
+Welcome to the wiki of the [**Node**](https://nodejs.org/en/) and [**Express**](https://expressjs.com/) tutorial to develop a responsive **Blog Website** with [**Bootstrap**](https://getbootstrap.com/docs/5.0/getting-started/introduction/) theme. Also, the tutorial is constructed in a way for being getting familiar with 12 steps of the 4 stages in the basic web application development process. 
 
 ## Architecture at a Glance
 
@@ -37,6 +37,25 @@ Following is a summary of basic concepts and knowledges recommended to be taken 
 - NodeJS, Express, Middleware
 - DevOps such as Github and Git
 - 12 steps of the 4 stages in the web app development process
+
+## Basic Web Application Development Process
+
+1. Ideation stage
+> 1. Source an idea
+> 1. Market research
+> 1. Define functionality
+2. Design stage
+> 1. Sketch your application
+> 1. Plan your workflow
+> 1. Wireframe the UI
+> 1. Seek early validation
+3. Development stage
+> 1. Architect the database
+> 1. Develop the frontend
+> 1. Build the backend
+4. Launch stage
+> 1. Host the application
+> 1. Deploy the application
 
 ## License and Copyright
 
