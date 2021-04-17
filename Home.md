@@ -38,7 +38,7 @@ Following is a summary of basic concepts and knowledges recommended to be taken 
 - DevOps such as Github and Git
 - 15 steps of the 5 essential stages in the web app development process
 
-## Basic Web Application Development Process
+## Generic Web Application Development Process
 
 1. Ideation stage
 > 1. Source an idea
