@@ -1,4 +1,4 @@
-Welcome to the wiki of the [**Node**](https://nodejs.org/en/) and [**Express**](https://expressjs.com/) tutorial to develop a responsive **Blog Website** with [**Bootstrap**](https://getbootstrap.com/docs/5.0/getting-started/introduction/) theme. Also, the tutorial is constructed in a way for being getting familiar with 12 steps of the 4 stages in the basic web application development process. 
+Welcome to the wiki of the [**Node**](https://nodejs.org/en/) and [**Express**](https://expressjs.com/) tutorial to develop a responsive **Blog Website** with [**Bootstrap**](https://getbootstrap.com/docs/5.0/getting-started/introduction/) theme. Also, the tutorial is constructed in a way for being getting familiar with 15 steps of the 5 stages in the basic web application development process. 
 
 ## Architecture at a Glance
 
@@ -36,7 +36,7 @@ Following is a summary of basic concepts and knowledges recommended to be taken 
 - CRUD and REST API
 - NodeJS, Express, Middleware
 - DevOps such as Github and Git
-- 12 steps of the 4 stages in the web app development process
+- 15 steps of the 5 stages in the web app development process
 
 ## Basic Web Application Development Process
 
@@ -44,18 +44,22 @@ Following is a summary of basic concepts and knowledges recommended to be taken 
 > 1. Source an idea
 > 1. Market research
 > 1. Define functionality
-2. Design stage
-> 4. Sketch your application
-> 4. Plan your workflow
-> 4. Wireframe the UI
-> 4. Seek early validation
-3. Development stage
-> 8. Architect the database
-> 8. Develop the frontend
-> 8. Build the backend
-4. Launch stage
-> 11. Host the application
-> 12. Deploy the application
+2. Discovery stage
+> 4. Verify the feasibility
+> 4. Test different technology and tools
+> 4. Project Planning and Kickoff
+3. Design stage
+> 7. Sketch your application
+> 7. Plan your workflow
+> 7. Wireframe the UI
+> 7. Seek early validation
+4. Development stage
+> 11. Architect the database
+> 11. Develop the frontend
+> 11. Build the backend
+5. Launch stage
+> 14. Host the application
+> 14. Deploy the application
 
 ## License and Copyright
 
