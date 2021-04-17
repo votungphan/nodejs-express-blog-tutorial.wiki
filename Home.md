@@ -17,7 +17,7 @@ This [**tutorial**](https://github.com/votungphan/nodejs-express-blog-tutorial/w
 - Passport.js integration for the authentication.
 - Google captcha integration for the form submission.
 - Google SEO optimization and Google Analytics integration.
-- Built-in Admin page with Stats and utilities to approach clients.
+- Built-in Admin page with Stats and utilities to manage users' desire.
 
 ## Question or Feedback
 
