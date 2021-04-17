@@ -35,8 +35,8 @@ Following is a summary of basic concepts and knowledges recommended to be taken 
 - TypeScript
 - CRUD and REST API
 - NodeJS, Express, Middleware
-- 12 steps of the 4 stages in the web app development process
 - DevOps such as Github and Git
+- 12 steps of the 4 stages in the web app development process
 
 ## License and Copyright
 
