@@ -51,7 +51,7 @@ Following is a summary of basic concepts and knowledges recommended to be taken 
 > 6. Sketch your application
 > 6. Plan your workflow
 > 6. Wireframe the UI
-> 6. Seek early validation
+> 6. Testing specification and planning
 4. Development stage
 > 10. Architect the database
 > 10. Develop the frontend
