@@ -44,19 +44,19 @@ Following is a summary of basic concepts and knowledges recommended to be taken 
 > 1. Source an idea
 > 1. Market research
 > 1. Define functionality
-2. Discovery stage
-> 4. Verify the feasibility
-> 4. Test different technology and tools
-> 4. Project Planning and Kickoff
+2. Kickoff stage
+> 4. Feasibility study 
+> 4. Planning and Kickoff
 3. Design stage
-> 7. Sketch your application
-> 7. Plan your workflow
-> 7. Wireframe the UI
-> 7. Seek early validation
+> 6. Sketch your application
+> 6. Plan your workflow
+> 6. Wireframe the UI
+> 6. Seek early validation
 4. Development stage
-> 11. Architect the database
-> 11. Develop the frontend
-> 11. Build the backend
+> 10. Architect the database
+> 10. Develop the frontend
+> 10. Build the backend
+> 10. Testing
 5. Launch stage
 > 14. Host the application
 > 14. Deploy the application
