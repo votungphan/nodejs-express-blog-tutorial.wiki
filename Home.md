@@ -51,12 +51,12 @@ Following is a summary of basic concepts and knowledges recommended to be taken 
 > 6. Sketch your application
 > 6. Plan your workflow
 > 6. Wireframe the UI
-> 6. Testing specification and planning
+> 6. Create the testing specification
 4. Development stage
 > 10. Architect the database
 > 10. Develop the frontend
 > 10. Build the backend
-> 10. Testing
+> 10. Test the application
 5. Launch stage
 > 14. Host the application
 > 14. Deploy the application
