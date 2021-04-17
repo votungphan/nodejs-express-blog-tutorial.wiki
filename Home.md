@@ -27,12 +27,16 @@ I would appreciate all types of question, comment or recommendation via the Proj
 
 ## Prerequisites
 
-Following is a summary of basic courses and knowledges recommended to be taken prior to the enrolling in this specific tutorial and most of the basic knowledge can be from <https://www.w3schools.com/> or other online sources:
+Following is a summary of basic concepts and knowledges recommended to be taken prior to the enrolling in this specific tutorial and most of the basic knowledge can be from <https://www.w3schools.com/> or other online sources:
 
-- HTML
-- JavaScript
+- Database, Frontend, Backend with MVC pattern
+- HTML/HTML5, CSS/Sass and JavaScript
+- Bootstrap or Materialize
 - TypeScript
-- CSS
+- CRUD and REST API
+- NodeJS, Express, Middleware
+- 12 steps of the 4 stages in the web app development process
+- DevOps such as Github and Git
 
 ## License and Copyright
 
